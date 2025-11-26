@@ -1,0 +1,4 @@
+{
+  "name": "Confidential Roulette",
+  "description": "A high-stakes, cyberpunk-styled roulette game powered by FHEVM. Bet on Odd/Even or Big/Small and decrypt the FHE-encrypted outcome."
+}
